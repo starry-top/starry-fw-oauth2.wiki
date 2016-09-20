@@ -12,3 +12,10 @@
 `http://localhost:8081/test/insertClientData`
 * 用户数据
 `http://localhost:8081/test/insertUsersData`
+
+### 数据库查看：
+`http://localhost:8081/h2-console/`
+
+``jdbc url: jdbc:h2:mem:dev``
+``username: sa``
+``password:` `
