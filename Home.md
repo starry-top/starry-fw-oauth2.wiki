@@ -16,6 +16,6 @@
 ### 数据库查看：
 `http://localhost:8081/h2-console/`
 
-``jdbc url: jdbc:h2:mem:dev``
-``username: sa``
-``password:` `
+* ``jdbc url: jdbc:h2:mem:dev``
+* ``username: sa``
+* ``password:` `
